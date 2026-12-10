@@ -1,0 +1,3 @@
+https://eye-bleach.onrender.com/
+
+I built a lightweight python web app, which serves a card with a random cat picture and a caption on every visit. I packaged it using python:3.12-alpine Dockerfile, also pushed the image to Docker Hub(linimary/eye-bleach) to practice a bit more. Then I deployed it as a Web Service on Render.
