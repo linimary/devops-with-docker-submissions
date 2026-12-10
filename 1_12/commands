@@ -1,0 +1,1 @@
+docker build . -t fe-project && docker run -p 127.0.0.1:5001:5001 fe-project
